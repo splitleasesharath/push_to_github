@@ -1,0 +1,9 @@
+{
+  "repository": {
+    "owner": "your-github-username",
+    "repo": "your-log-repository",
+    "branch": "main"
+  },
+  "logPath": "logs/",
+  "commitMessageTemplate": "Add log: {timestamp}"
+}

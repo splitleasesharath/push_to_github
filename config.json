@@ -1,0 +1,9 @@
+{
+  "repository": {
+    "owner": "splitleasesharath",
+    "repo": "logs",
+    "branch": "main"
+  },
+  "logPath": "bubble_logs/backend/",
+  "commitMessageTemplate": "Add log: {timestamp}"
+}
